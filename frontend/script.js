@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://todo-backend-mustafa.onrender.com/api/tasks";
 
 // Sayfa yüklenince görevleri çek
 document.addEventListener("DOMContentLoaded", fetchTasks);
